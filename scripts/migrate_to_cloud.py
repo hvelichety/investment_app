@@ -13,9 +13,20 @@ re-run: existing cloud tables are dropped and rebuilt from the local file.
 import os
 import sqlite3
 import sys
+import time
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOCAL_DB = os.path.join(ROOT_DIR, "data", "financial_metrics.db")
+
+# Rows sent per INSERT batch. Large tables (daily_prices) sent in one request
+# can run for minutes and get cut off by Turso's gateway (502 / connection
+# closed), so we send and commit them in smaller pieces.
+CHUNK_SIZE = 500
+
+# Whole-sync attempts. The sync drops and rebuilds every table, so retrying
+# from the top is safe and never leaves duplicate rows behind.
+MAX_ATTEMPTS = 4
+RETRY_DELAYS = [30, 60, 120]  # seconds between attempts
 
 
 def main():
@@ -30,6 +41,21 @@ def main():
         print(f"Local database not found: {LOCAL_DB}")
         sys.exit(1)
 
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            sync(url, token)
+            return
+        except Exception as exc:  # libsql raises ValueError for Hrana/HTTP errors
+            if attempt == MAX_ATTEMPTS:
+                print(f"Attempt {attempt}/{MAX_ATTEMPTS} failed: {exc}")
+                raise
+            delay = RETRY_DELAYS[min(attempt - 1, len(RETRY_DELAYS) - 1)]
+            print(f"Attempt {attempt}/{MAX_ATTEMPTS} failed: {exc}")
+            print(f"Retrying the full sync in {delay}s...")
+            time.sleep(delay)
+
+
+def sync(url, token):
     import libsql
 
     print(f"Connecting to cloud database: {url.split('@')[-1]}")
@@ -71,7 +97,10 @@ def main():
         rows = lcur.fetchall()
         if rows:
             placeholders = ", ".join(["?"] * len(rows[0]))
-            remote.cursor().executemany(f'INSERT INTO "{name}" VALUES ({placeholders})', rows)
+            insert_sql = f'INSERT INTO "{name}" VALUES ({placeholders})'
+            for start in range(0, len(rows), CHUNK_SIZE):
+                remote.cursor().executemany(insert_sql, rows[start:start + CHUNK_SIZE])
+                remote.commit()
         remote.commit()
 
         total_rows += len(rows)
