@@ -30,6 +30,10 @@ A call works when a stock below or near the low end of the band beats the S&P 50
 
 | Date | Ticker | Gate | Fixes | Holds | Issue |
 |---|---|---|---|---|---|
+| 2026-12-05 | TSLA | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/37 |
+| 2026-12-05 | SPCX | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/36 |
+| 2026-12-05 | RH | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/38 |
+| 2026-12-05 | NVDA | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/39 |
 | 2026-11-28 | TSLA | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/32 |
 | 2026-11-28 | SPCX | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/31 |
 | 2026-11-28 | RH | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/33 |
