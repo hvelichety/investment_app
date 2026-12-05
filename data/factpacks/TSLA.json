@@ -1,10 +1,10 @@
 {
-  "week_ending": "2026-11-27",
-  "close": 400.0,
+  "week_ending": "2026-12-04",
+  "close": 410.6499938964844,
   "shares_m": 3952.757946,
   "benchmark": {
     "symbol": "^GSPC",
-    "close": 7297.490234375
+    "close": 7297.06982421875
   },
   "gate": {
     "ticker": "TSLA",
