@@ -30,7 +30,8 @@ kpis:
   - analyst EPS estimate revisions (low / avg / high)
   - price 5 business days after each earnings report vs that year's band (history in the P/E range chart, 2026-10-22)
   - short interest as % of shares outstanding, and days to cover, at quarter end (charts 2026-11-01); also each FINRA mid-month and month-end count (2026-11-26 post)
-  - insider buys and sells since the last earnings report (2026-11-26 post)
+  - insider buys and sells since the last earnings report (2026-11-26 post); CEO share pledges and margin-loan terms (13D/A, 2026-12-08 post)
+  - company guidance vs consensus EPS: when guidance implies EPS far below consensus, the band is void until analysts reset (2026-12-11 post)
   - RSI (14-day) as a technical check after the fundamentals; below 30 is oversold (2026-11-22 chart, RSI 33.48 at the $107.94 Nov 20 close)
 
 decisions:   # position actions taken under the band method, for context in later reports
@@ -41,6 +42,8 @@ decisions:   # position actions taken under the band method, for context in late
   - 2026-11-19: another good entry point; re-entering on Nov 20 in the $110 range ($110.90 Nov 19 close, P/E 20.9x FY2026E, near the $106 20x line)
   - 2026-11-20: re-entered the trade at $109.35 (2026-11-21 post)
   - 2026-11-25: bouncing off the low band; +8.84% intraday to $112.60 on a down day for the market (2026-11-25 post)
+  - 2026-12-08: setup still stands into earnings after a -7.6% day to $90.39 (Telsey target cut to $125; CEO pledged 1.7M shares to a Morgan Stanley credit line); price ~13% below the FY26 20x line on $5.21 EPS (2026-12-08 post and chart)
+  - 2026-12-11: exiting the long before Christmas. Q3 missed, FY26 guide cut with no EPS figure; backing out the Q4 guide puts FY26 EPS near zero ($0.06-0.48 by Pei's math), so 20x/30x on it is meaningless and the band setup is done; FY27 recovery doubtful given deeper discounting (2026-12-11 post)
 
 leading_indicators:
   - Tariff policy changes lead margin changes.

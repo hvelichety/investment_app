@@ -3,8 +3,8 @@
 ticker: NVDA
 source: stockanalysis.com
 url: https://stockanalysis.com/stocks/nvda/forecast/
-recorded: 2026-12-04
-site_updated: 2026-11-24
+recorded: 2026-12-11
+site_updated: 2026-12-10
 eps:
-  0y: {fiscal_year: "FY2027 as the site labels it (ends Jan 31, 2027)", low: 9.39, avg: 9.67, high: 10.52, analysts: 53}
+  0y: {fiscal_year: "FY2027 as the site labels it (ends Jan 31, 2027)", low: 9.31, avg: 9.66, high: 10.10, analysts: 56}
   # +1y (FY2028) is Pro-only on the site; Yahoo fills it

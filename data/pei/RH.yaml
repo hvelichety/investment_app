@@ -16,3 +16,18 @@ entries:
     post: https://group-think-talk.slack.com/archives/C0A22TTJSN5/p1795629840544229
     period: 0y
     zone: near the low end   # "bouncing off the low band"; no estimate or band edges stated
+  - date: 2026-12-08
+    post: https://group-think-talk.slack.com/archives/C0A22TTJSN5/p1796726146552039
+    period: 0y
+    estimate_avg: 5.21      # FY26 consensus, Yahoo Finance as of Dec 8 (chart footnote)
+    band_low: 104
+    band_high: 156
+    zone: below the band    # "roughly 13% below the low end of the FY26 band"
+  - date: 2026-12-08
+    post: https://group-think-talk.slack.com/archives/C0A22TTJSN5/p1796726146552039
+    period: +1y
+    estimate_avg: 8.32
+    band_low: 166
+    band_high: 250
+  # 2026-12-11 (p1796998882006109): Pei puts FY26 EPS at ~$0.06-0.48 after the Q3 guide
+  # and calls the band setup void; no average stated, so no entry. Consensus not reset yet.

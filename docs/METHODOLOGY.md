@@ -48,6 +48,11 @@ Where the price sits in the band drives position sizing, not a buy/sell call:
   the technical analysis", #stock-rh, 2026-11-22): a 14-day RSI near or
   below 30 (oversold) at the low end of the band supports the scale-in
   signal; it never overrides the band.
+- Exit when projected earnings are impaired ("The 20x/30x trade setup no
+  longer works due to the earnings results", #stock-rh, 2026-12-11): if
+  results or guidance imply EPS far below the consensus the band uses, the
+  band is void, and the position is closed rather than scaled into. Until
+  analysts reset their numbers, quote the band as stale.
 
 ## 3. Leading indicators per thesis
 
