@@ -1,10 +1,10 @@
 {
-  "week_ending": "2026-11-27",
-  "close": 133.58999633789062,
+  "week_ending": "2026-12-04",
+  "close": 132.00999450683594,
   "shares_m": 13579.0,
   "benchmark": {
     "symbol": "^GSPC",
-    "close": 7297.490234375
+    "close": 7297.06982421875
   },
   "gate": {
     "ticker": "SPCX",

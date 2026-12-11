@@ -1,6 +1,6 @@
 {
-  "week_ending": "2026-11-27",
-  "close": 111.0999984741211,
+  "week_ending": "2026-12-04",
+  "close": 97.87000274658203,
   "band_basis": "eps",
   "bands": {
     "0y": {
@@ -9,8 +9,8 @@
       "yahoo_avg": 5.2925,
       "low": 105.85000000000001,
       "high": 158.775,
-      "position": 9.9,
-      "zone": "near the low end"
+      "position": -15.1,
+      "zone": "below the band"
     },
     "+1y": {
       "estimate_avg": 8.45253,
@@ -18,14 +18,14 @@
       "yahoo_avg": 8.45253,
       "low": 169.05059999999997,
       "high": 253.5759,
-      "position": -68.6,
+      "position": -84.2,
       "zone": "below the band"
     }
   },
   "shares_m": 18.933159,
   "benchmark": {
     "symbol": "^GSPC",
-    "close": 7297.490234375
+    "close": 7297.06982421875
   },
   "gate": {
     "ticker": "RH",

@@ -1,4 +1,4 @@
-# Analyst scorecard: week ending 2026-11-27
+# Analyst scorecard: week ending 2026-12-04
 
 Written by the Friday fact pack run (scripts/scorecard.py). Thresholds are in src/analysis/scorecard.py.
 
@@ -6,10 +6,10 @@ Written by the Friday fact pack run (scripts/scorecard.py). Thresholds are in sr
 
 | Ticker | Close | Band zone | Position | Estimate (source) | vs Yahoo | vs Pei | Data check |
 |---|---|---|---|---|---|---|---|
-| NVDA | $150.49 | below the band | -48.1% | 9.67246 (Yahoo Finance) | – | – | pass |
-| RH | $111.1 | near the low end | 9.9% | 5.2925 (Yahoo Finance) | – | – | pass |
-| SPCX | $133.59 | – | – | – | – | – | pass |
-| TSLA | $400.0 | – | – | – | – | – | pass |
+| NVDA | $138.81 | below the band | -52.1% | 9.65616 (Yahoo Finance) | – | – | pass |
+| RH | $97.87 | below the band | -15.1% | 5.2925 (Yahoo Finance) | – | – | pass |
+| SPCX | $132.01 | – | – | – | – | – | pass |
+| TSLA | $410.65 | – | – | – | – | – | pass |
 
 ## Flags
 
@@ -30,6 +30,10 @@ A call works when a stock below or near the low end of the band beats the S&P 50
 
 | Date | Ticker | Gate | Fixes | Holds | Issue |
 |---|---|---|---|---|---|
+| 2026-12-05 | TSLA | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/37 |
+| 2026-12-05 | SPCX | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/36 |
+| 2026-12-05 | RH | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/38 |
+| 2026-12-05 | NVDA | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/39 |
 | 2026-11-28 | TSLA | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/32 |
 | 2026-11-28 | SPCX | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/31 |
 | 2026-11-28 | RH | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/33 |

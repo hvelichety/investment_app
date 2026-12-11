@@ -1,21 +1,21 @@
-<!-- week ending 2026-11-27 -->
+<!-- week ending 2026-12-04 -->
 # RH (RH) fact pack
 
 No sourced quarterly fundamentals for this ticker yet; figures below are market data and third-party analyst estimates (‡), not company filings.
 
-## Week ending 2026-11-27 [market_data]
+## Week ending 2026-12-04 [market_data]
 
 Market data: Yahoo Finance daily closes.
 
-- RH close: $111.10
-- 1-week change: +2.9% (from $107.94 on 2026-11-20)
-- 4-week change: -24.2% (from $146.66 on 2026-10-30)
-- 52-week range: $103.45 – $232.90 (251 trading days in data)
-- Since 2026-10-07 close (RH $115.19 → $111.10 on 2026-11-27):
-  - vs S&P 500: +2.9 pts (RH -3.6%, S&P 500 -6.5%)
-  - vs Nasdaq: +8.8 pts (RH -3.6%, Nasdaq -12.4%)
-  - vs Russell 2000: -2.0 pts (RH -3.6%, Russell 2000 -1.5%)
-- RH market cap: $2.10B (18.9M shares)
+- RH close: $97.87
+- 1-week change: -11.9% (from $111.10 on 2026-11-27)
+- 4-week change: -25.3% (from $130.96 on 2026-11-06)
+- 52-week range: $97.87 – $232.90 (251 trading days in data)
+- Since 2026-10-07 close (RH $115.19 → $97.87 on 2026-12-04):
+  - vs S&P 500: -8.6 pts (RH -15.0%, S&P 500 -6.5%)
+  - vs Nasdaq: -2.9 pts (RH -15.0%, Nasdaq -12.2%)
+  - vs Russell 2000: -14.3 pts (RH -15.0%, Russell 2000 -0.7%)
+- RH market cap: $1.85B (18.9M shares)
 
 ## Valuation band [market_data]
 
@@ -23,12 +23,12 @@ Band = the average analyst estimate × the multiple range. Analyst estimates are
 
 - current fiscal year: EPS avg $5.29‡ (range $3.89 – $7.07‡, 19 analysts; Yahoo Finance) × 20x – 30x P/E
   - Band: $105.85 – $158.78 (full estimate range: $77.84 – $211.95)
-  - Current P/E on the average estimate: 21.0x
-  - Price $111.10 sits at 10% of the band: near the low end
+  - Current P/E on the average estimate: 18.5x
+  - Price $97.87 sits at -15% of the band: below the band
 - next fiscal year: EPS avg $8.45‡ (range $2.78 – $10.81‡, 20 analysts; Yahoo Finance) × 20x – 30x P/E
   - Band: $169.05 – $253.58 (full estimate range: $55.60 – $324.30)
-  - Current P/E on the average estimate: 13.1x
-  - Price $111.10 sits at -69% of the band: below the band
+  - Current P/E on the average estimate: 11.6x
+  - Price $97.87 sits at -84% of the band: below the band
 
 ## Sources
 
