@@ -1,4 +1,4 @@
-# Analyst scorecard: week ending 2026-12-04
+# Analyst scorecard: week ending 2026-12-11
 
 Written by the Friday fact pack run (scripts/scorecard.py). Thresholds are in src/analysis/scorecard.py.
 
@@ -6,14 +6,16 @@ Written by the Friday fact pack run (scripts/scorecard.py). Thresholds are in sr
 
 | Ticker | Close | Band zone | Position | Estimate (source) | vs Yahoo | vs Pei | Data check |
 |---|---|---|---|---|---|---|---|
-| NVDA | $138.81 | below the band | -52.1% | 9.65616 (Yahoo Finance) | – | – | pass |
-| RH | $97.87 | below the band | -15.1% | 5.2925 (Yahoo Finance) | – | – | pass |
-| SPCX | $132.01 | – | – | – | – | – | pass |
-| TSLA | $410.65 | – | – | – | – | – | pass |
+| NVDA | $127.53 | below the band | -56.0% | 9.65545 (Yahoo Finance) | – | – | pass |
+| RH | $64.46 | above the band | 2588.3% | 0.23118 (Yahoo Finance) | – | – | fixed |
+| SPCX | $144.76 | – | – | – | – | – | pass |
+| TSLA | $349.17 | – | – | – | – | – | pass |
 
 ## Flags
 
-- None this week.
+- RH: 1 fact pack line(s) removed by the data check
+- RH: consensus estimate moved -95.6% week to week
+- RH: 1-week change -34.1%: confirm it with a news item before writing about it
 
 ## Track record of band calls
 

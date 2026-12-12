@@ -1,35 +1,50 @@
 {
-  "week_ending": "2026-12-04",
-  "close": 97.87000274658203,
+  "week_ending": "2026-12-11",
+  "close": 64.45999908447266,
   "band_basis": "eps",
   "bands": {
     "0y": {
-      "estimate_avg": 5.2925,
+      "estimate_avg": 0.23118,
       "source": "Yahoo Finance",
-      "yahoo_avg": 5.2925,
-      "low": 105.85000000000001,
-      "high": 158.775,
-      "position": -15.1,
-      "zone": "below the band"
+      "yahoo_avg": 0.23118,
+      "low": 4.6236,
+      "high": 6.9354,
+      "position": 2588.3,
+      "zone": "above the band"
     },
     "+1y": {
-      "estimate_avg": 8.45253,
+      "estimate_avg": 5.1997,
       "source": "Yahoo Finance",
-      "yahoo_avg": 8.45253,
-      "low": 169.05059999999997,
-      "high": 253.5759,
-      "position": -84.2,
+      "yahoo_avg": 5.1997,
+      "low": 103.994,
+      "high": 155.99099999999999,
+      "position": -76.0,
       "zone": "below the band"
     }
   },
-  "shares_m": 18.933159,
+  "shares_m": 18.933791,
   "benchmark": {
     "symbol": "^GSPC",
-    "close": 7297.06982421875
+    "close": 7066.169921875
   },
   "gate": {
     "ticker": "RH",
-    "status": "pass",
-    "findings": []
+    "status": "fixed",
+    "findings": [
+      {
+        "check": "weekly_move",
+        "severity": "warn",
+        "detail": "1-week change -34.1%: confirm it with a news item before writing about it",
+        "fixed": false,
+        "fix": ""
+      },
+      {
+        "check": "sanity",
+        "severity": "hold",
+        "detail": "P/E 278.8x is outside 0\u2013200x",
+        "fixed": true,
+        "fix": "line removed from the fact pack"
+      }
+    ]
   }
 }
