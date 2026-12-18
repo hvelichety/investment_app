@@ -11,3 +11,7 @@ week_ending,ticker,close,benchmark,benchmark_close,band_period,band_low,band_hig
 2026-12-04,RH,97.87,^GSPC,7297.07,0y,105.85,158.78,-15.1,below the band,5.2925,Yahoo Finance,5.2925,,18.9,,,,,pass,0,
 2026-12-04,SPCX,132.01,^GSPC,7297.07,,,,,,,,,,13579.0,,,,,pass,0,
 2026-12-04,TSLA,410.65,^GSPC,7297.07,,,,,,,,,,3952.8,,,,,pass,0,
+2026-12-11,NVDA,127.53,^GSPC,7066.17,0y,289.66,579.33,-56.0,below the band,9.65545,Yahoo Finance,9.65545,,24000.0,,,,,pass,0,
+2026-12-11,RH,64.46,^GSPC,7066.17,0y,4.62,6.94,2588.3,above the band,0.23118,Yahoo Finance,0.23118,,18.9,,,,,fixed,1,1-week change -34.1%: confirm it with a news item before writing about it
+2026-12-11,SPCX,144.76,^GSPC,7066.17,,,,,,,,,,13579.0,,,,,pass,0,
+2026-12-11,TSLA,349.17,^GSPC,7066.17,,,,,,,,,,3952.8,,,,,pass,0,

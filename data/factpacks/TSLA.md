@@ -1,25 +1,25 @@
-<!-- week ending 2026-12-04 -->
+<!-- week ending 2026-12-11 -->
 # TSLA (TSLA) fact pack
 
 No sourced quarterly fundamentals for this ticker yet; figures below are market data and third-party analyst estimates (‡), not company filings.
 
-## Week ending 2026-12-04 [market_data]
+## Week ending 2026-12-11 [market_data]
 
 Market data: Yahoo Finance daily closes.
 
-- TSLA close: $410.65
-- 1-week change: +2.7% (from $400.00 on 2026-11-27)
-- 4-week change: +14.6% (from $358.22 on 2026-11-06)
+- TSLA close: $349.17
+- 1-week change: -15.0% (from $410.65 on 2026-12-04)
+- 4-week change: -10.5% (from $390.22 on 2026-11-13)
 - 52-week range: $298.32 – $489.88 (251 trading days in data)
-- Since 2026-10-14 close (TSLA $367.16 → $410.65 on 2026-12-04):
-  - vs S&P 500: +17.3 pts (TSLA +11.8%, S&P 500 -5.5%)
-  - vs Nasdaq: +21.2 pts (TSLA +11.8%, Nasdaq -9.4%)
-- Acquisition reference (SPCX acquiring TSLA): SPCX market value $1.65T ($132.01 × 12,475M diluted shares, SpaceX Q3 2026 10-Q) vs TSLA $1.45T (3,541M diluted shares); gap $192.71B, $54.42 per TSLA share
-  - 25% line: $424.26 (TSLA close + 25% of the gap per share)
-  - 50% line: $437.86 (TSLA close + 50% of the gap per share)
-- TSLA market cap: $1.62T (3,953M shares)
-- SPCX close: $132.01; market cap $1.79T (13,579M shares)
-- TSLA market cap vs SPCX: $1.62T vs $1.79T, 0.91x (9.4% discount)
+- Since 2026-10-14 close (TSLA $367.16 → $349.17 on 2026-12-11):
+  - vs S&P 500: +3.6 pts (TSLA -4.9%, S&P 500 -8.5%)
+  - vs Nasdaq: +6.7 pts (TSLA -4.9%, Nasdaq -11.6%)
+- Acquisition reference (SPCX acquiring TSLA): SPCX market value $1.81T ($144.76 × 12,475M diluted shares, SpaceX Q3 2026 10-Q) vs TSLA $1.24T (3,541M diluted shares); gap $569.47B, $160.82 per TSLA share
+  - 25% line: $389.38 (TSLA close + 25% of the gap per share)
+  - 50% line: $429.58 (TSLA close + 50% of the gap per share)
+- TSLA market cap: $1.38T (3,953M shares)
+- SPCX close: $144.76; market cap $1.97T (13,579M shares)
+- TSLA market cap vs SPCX: $1.38T vs $1.97T, 0.70x (29.8% discount)
 
 ## Sources
 
