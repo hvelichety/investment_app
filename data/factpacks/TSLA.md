@@ -1,25 +1,25 @@
-<!-- week ending 2026-12-17 -->
+<!-- week ending 2026-12-24 -->
 # TSLA (TSLA) fact pack
 
 No sourced quarterly fundamentals for this ticker yet; figures below are market data and third-party analyst estimates (‡), not company filings.
 
-## Week ending 2026-12-17 [market_data]
+## Week ending 2026-12-24 [market_data]
 
 Market data: Yahoo Finance daily closes.
 
-- TSLA close: $376.03
-- 1-week change: +8.1% (from $347.87 on 2026-12-10)
-- 4-week change: +0.4% (from $374.41 on 2026-11-19)
-- 52-week range: $298.32 – $488.73 (251 trading days in data)
-- Since 2026-10-14 close (TSLA $367.16 → $376.03 on 2026-12-17):
-  - vs S&P 500: +9.2 pts (TSLA +2.4%, S&P 500 -6.8%)
-  - vs Nasdaq: +10.9 pts (TSLA +2.4%, Nasdaq -8.5%)
-- Acquisition reference (SPCX acquiring TSLA): SPCX market value $1.90T ($152.41 × 12,475M diluted shares, SpaceX Q3 2026 10-Q) vs TSLA $1.33T (3,541M diluted shares); gap $569.79B, $160.91 per TSLA share
-  - 25% line: $416.26 (TSLA close + 25% of the gap per share)
-  - 50% line: $456.49 (TSLA close + 50% of the gap per share)
-- TSLA market cap: $1.49T (3,953M shares)
-- SPCX close: $152.41; market cap $2.07T (13,579M shares)
-- TSLA market cap vs SPCX: $1.49T vs $2.07T, 0.72x (28.2% discount)
+- TSLA close: $393.52
+- 1-week change: +4.7% (from $376.03 on 2026-12-17)
+- 4-week change: +3.5% (from $380.14 on 2026-11-25)
+- 52-week range: $298.32 – $475.19 (251 trading days in data)
+- Since 2026-10-14 close (TSLA $367.16 → $393.52 on 2026-12-24):
+  - vs S&P 500: +10.9 pts (TSLA +7.2%, S&P 500 -3.7%)
+  - vs Nasdaq: +12.8 pts (TSLA +7.2%, Nasdaq -5.6%)
+- Acquisition reference (SPCX acquiring TSLA): SPCX market value $1.94T ($155.15 × 12,475M diluted shares, SpaceX Q3 2026 10-Q) vs TSLA $1.39T (3,541M diluted shares); gap $542.04B, $153.08 per TSLA share
+  - 25% line: $431.79 (TSLA close + 25% of the gap per share)
+  - 50% line: $470.06 (TSLA close + 50% of the gap per share)
+- TSLA market cap: $1.56T (3,953M shares)
+- SPCX close: $155.15; market cap $2.11T (13,579M shares)
+- TSLA market cap vs SPCX: $1.56T vs $2.11T, 0.74x (26.2% discount)
 
 ## Sources
 

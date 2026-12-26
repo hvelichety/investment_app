@@ -1,4 +1,4 @@
-<!-- week ending 2026-12-17 -->
+<!-- week ending 2026-12-24 -->
 # Space Exploration Technologies Corp. (SPCX) fact pack
 
 Latest reported quarter: **2026Q3**. Units: USD. Each column header names the source documents for that quarter; cite those keys. † = derived from company totals (formula in the appendix); ‡ = third-party estimate, not company data.
@@ -74,14 +74,14 @@ Latest reported quarter: **2026Q3**. Units: USD. Each column header names the so
 - Net cash: $51.01B
 - Shares outstanding: 13,579M
 
-## Valuation at $152.41 (2026-12-17 close)
+## Valuation at $155.15 (2026-12-24 close)
 
-- Market cap: $2.07T (13,579M shares, balance sheet 2026-09-30)
-- Enterprise value: $2.02T (net cash $51.01B)
-- Market cap / TTM revenue: 64.6x
-- EV / TTM revenue: 63.0x
-- EV / annualized run-rate revenue: 34.6x
-- EV / TTM adjusted EBITDA: 135.1x
+- Market cap: $2.11T (13,579M shares, balance sheet 2026-09-30)
+- Enterprise value: $2.06T (net cash $51.01B)
+- Market cap / TTM revenue: 65.7x
+- EV / TTM revenue: 64.2x
+- EV / annualized run-rate revenue: 35.3x
+- EV / TTM adjusted EBITDA: 137.6x
 
 ## 2026Q3 actual vs estimate‡ [q3_2026_consensus]
 
@@ -92,21 +92,21 @@ Latest reported quarter: **2026Q3**. Units: USD. Each column header names the so
 | AI / Super Intelligence | $7.56B | $6.47B | +16.8% |
 | Total | $14.57B | $12.72B | +14.6% |
 
-## Week ending 2026-12-17 [market_data]
+## Week ending 2026-12-24 [market_data]
 
 Market data: Yahoo Finance daily closes. Fundamentals above are unchanged unless a release came out this week.
 
-- SPCX close: $152.41
-- 1-week change: +9.5% (from $139.22 on 2026-12-10)
-- 4-week change: +10.1% (from $138.43 on 2026-11-19)
-- 52-week range: $108.27 – $211.39 (131 trading days in data)
-- Since 2026-10-13 close (SPCX $156.54 → $152.41 on 2026-12-17):
-  - vs S&P 500: +5.2 pts (SPCX -2.6%, S&P 500 -7.8%)
-  - vs Nasdaq: +7.6 pts (SPCX -2.6%, Nasdaq -10.2%)
-- EV / TTM revenue: 63.0x (a week earlier at the same fundamentals: 57.4x)
-- EV / annualized run-rate revenue: 34.6x (a week earlier at the same fundamentals: 31.6x)
-- TSLA close: $376.03; market cap $1.49T (3,953M shares)
-- SPCX market cap vs TSLA: $2.07T vs $1.49T, 1.39x (39.2% premium)
+- SPCX close: $155.15
+- 1-week change: +1.8% (from $152.41 on 2026-12-17)
+- 4-week change: +21.7% (from $127.44 on 2026-11-25)
+- 52-week range: $108.27 – $211.39 (136 trading days in data)
+- Since 2026-10-13 close (SPCX $156.54 → $155.15 on 2026-12-24):
+  - vs S&P 500: +3.9 pts (SPCX -0.9%, S&P 500 -4.8%)
+  - vs Nasdaq: +6.5 pts (SPCX -0.9%, Nasdaq -7.4%)
+- EV / TTM revenue: 64.2x (a week earlier at the same fundamentals: 63.0x)
+- EV / annualized run-rate revenue: 35.3x (a week earlier at the same fundamentals: 34.6x)
+- TSLA close: $393.52; market cap $1.56T (3,953M shares)
+- SPCX market cap vs TSLA: $2.11T vs $1.56T, 1.35x (35.4% premium)
 
 ## Sources
 

@@ -1,6 +1,6 @@
 {
-  "week_ending": "2026-12-17",
-  "close": 59.90999984741211,
+  "week_ending": "2026-12-24",
+  "close": 56.88999938964844,
   "band_basis": "eps",
   "bands": {
     "0y": {
@@ -9,7 +9,7 @@
       "yahoo_avg": 0.32706,
       "low": 6.5412,
       "high": 9.8118,
-      "position": 1631.8,
+      "position": 1539.4,
       "zone": "above the band"
     },
     "+1y": {
@@ -18,30 +18,23 @@
       "yahoo_avg": 2.90692,
       "low": 58.1384,
       "high": 87.2076,
-      "position": 6.1,
-      "zone": "near the low end"
+      "position": -4.3,
+      "zone": "below the band"
     }
   },
   "shares_m": 18.933791,
   "benchmark": {
     "symbol": "^GSPC",
-    "close": 7196.60009765625
+    "close": 7430.93017578125
   },
   "gate": {
     "ticker": "RH",
     "status": "fixed",
     "findings": [
       {
-        "check": "weekly_move",
-        "severity": "warn",
-        "detail": "1-week change -28.1%: confirm it with a news item before writing about it",
-        "fixed": false,
-        "fix": ""
-      },
-      {
         "check": "sanity",
         "severity": "hold",
-        "detail": "band position 1632% is outside -150% to 250%",
+        "detail": "band position 1539% is outside -150% to 250%",
         "fixed": true,
         "fix": "line removed from the fact pack"
       }
