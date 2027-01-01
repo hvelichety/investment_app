@@ -1,4 +1,4 @@
-# Analyst scorecard: week ending 2026-12-11
+# Analyst scorecard: week ending 2026-12-24
 
 Written by the Friday fact pack run (scripts/scorecard.py). Thresholds are in src/analysis/scorecard.py.
 
@@ -6,16 +6,14 @@ Written by the Friday fact pack run (scripts/scorecard.py). Thresholds are in sr
 
 | Ticker | Close | Band zone | Position | Estimate (source) | vs Yahoo | vs Pei | Data check |
 |---|---|---|---|---|---|---|---|
-| NVDA | $127.53 | below the band | -56.0% | 9.65545 (Yahoo Finance) | – | – | pass |
-| RH | $64.46 | above the band | 2588.3% | 0.23118 (Yahoo Finance) | – | – | fixed |
-| SPCX | $144.76 | – | – | – | – | – | pass |
-| TSLA | $349.17 | – | – | – | – | – | pass |
+| NVDA | $141.83 | below the band | -51.0% | 9.65313 (Yahoo Finance) | – | – | pass |
+| RH | $56.89 | above the band | 1539.4% | 0.32706 (Yahoo Finance) | – | – | fixed |
+| SPCX | $155.15 | – | – | – | – | – | pass |
+| TSLA | $393.52 | – | – | – | – | – | pass |
 
 ## Flags
 
 - RH: 1 fact pack line(s) removed by the data check
-- RH: consensus estimate moved -95.6% week to week
-- RH: 1-week change -34.1%: confirm it with a news item before writing about it
 
 ## Track record of band calls
 
@@ -23,8 +21,8 @@ A call works when a stock below or near the low end of the band beats the S&P 50
 
 | Ticker | 4-week calls (worked) | 12-week calls (worked) | 4-week avg edge | 12-week avg edge |
 |---|---|---|---|---|
-| NVDA | not enough history | not enough history | – | – |
-| RH | not enough history | not enough history | – | – |
+| NVDA | 1 (1) | not enough history | +5.5 pts | – |
+| RH | 1 (0) | not enough history | -54.8 pts | – |
 | SPCX | not enough history | not enough history | – | – |
 | TSLA | not enough history | not enough history | – | – |
 
@@ -32,6 +30,14 @@ A call works when a stock below or near the low end of the band beats the S&P 50
 
 | Date | Ticker | Gate | Fixes | Holds | Issue |
 |---|---|---|---|---|---|
+| 2026-12-26 | TSLA | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/49 |
+| 2026-12-26 | SPCX | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/48 |
+| 2026-12-26 | RH | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/51 |
+| 2026-12-26 | NVDA | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/50 |
+| 2026-12-19 | TSLA | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/45 |
+| 2026-12-19 | SPCX | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/44 |
+| 2026-12-19 | RH | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/47 |
+| 2026-12-19 | NVDA | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/46 |
 | 2026-12-12 | TSLA | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/41 |
 | 2026-12-12 | SPCX | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/40 |
 | 2026-12-12 | RH | pass | 0 | 0 | https://github.com/hvelichety/investment_app/issues/43 |
