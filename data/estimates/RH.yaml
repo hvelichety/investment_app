@@ -5,9 +5,9 @@
 ticker: RH
 source: stockanalysis.com
 url: https://stockanalysis.com/stocks/rh/forecast/
-recorded: 2026-12-18
+recorded: 2027-01-01
 site_updated: 2026-10-20
-# Withheld on purpose. On Dec 18 the site was still dated Oct 20: FY2027 EPS 4.10 / 5.30 / 7.07 (low/avg/high),
+# Withheld on purpose. On Dec 18 and again on Jan 1 the site was still dated Oct 20: FY2027 EPS 4.10 / 5.30 / 7.07 (low/avg/high),
 # 19 analysts. That predates the Dec 10 Q3 guide cut. Yahoo's consensus has already reset to about $0.23.
 # Recording 5.30 would override Yahoo and draw a band Pei called void on Dec 11, so no period is
 # recorded and Yahoo fills every period. Restore the figures once the site updates after the cut.
