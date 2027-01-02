@@ -1,4 +1,4 @@
-# Analyst scorecard: week ending 2026-12-24
+# Analyst scorecard: week ending 2026-12-31
 
 Written by the Friday fact pack run (scripts/scorecard.py). Thresholds are in src/analysis/scorecard.py.
 
@@ -6,10 +6,10 @@ Written by the Friday fact pack run (scripts/scorecard.py). Thresholds are in sr
 
 | Ticker | Close | Band zone | Position | Estimate (source) | vs Yahoo | vs Pei | Data check |
 |---|---|---|---|---|---|---|---|
-| NVDA | $141.83 | below the band | -51.0% | 9.65313 (Yahoo Finance) | – | – | pass |
-| RH | $56.89 | above the band | 1539.4% | 0.32706 (Yahoo Finance) | – | – | fixed |
-| SPCX | $155.15 | – | – | – | – | – | pass |
-| TSLA | $393.52 | – | – | – | – | – | pass |
+| NVDA | $134.85 | below the band | -53.4% | 9.65313 (Yahoo Finance) | – | – | pass |
+| RH | $51.66 | above the band | 1379.5% | 0.32706 (Yahoo Finance) | – | – | fixed |
+| SPCX | $152.34 | – | – | – | – | – | pass |
+| TSLA | $389.99 | – | – | – | – | – | pass |
 
 ## Flags
 
@@ -21,8 +21,8 @@ A call works when a stock below or near the low end of the band beats the S&P 50
 
 | Ticker | 4-week calls (worked) | 12-week calls (worked) | 4-week avg edge | 12-week avg edge |
 |---|---|---|---|---|
-| NVDA | 1 (1) | not enough history | +5.5 pts | – |
-| RH | 1 (0) | not enough history | -54.8 pts | – |
+| NVDA | 2 (1) | not enough history | -2.3 pts | – |
+| RH | 2 (0) | not enough history | -53.9 pts | – |
 | SPCX | not enough history | not enough history | – | – |
 | TSLA | not enough history | not enough history | – | – |
 

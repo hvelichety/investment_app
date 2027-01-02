@@ -1,22 +1,22 @@
-<!-- week ending 2026-12-24 -->
+<!-- week ending 2026-12-31 -->
 # NVDA (NVDA) fact pack
 
 No sourced quarterly fundamentals for this ticker yet; figures below are market data and third-party analyst estimates (‡), not company filings.
 
-## Week ending 2026-12-24 [market_data]
+## Week ending 2026-12-31 [market_data]
 
 Market data: Yahoo Finance daily closes.
 
-- NVDA close: $141.83
-- 1-week change: +2.9% (from $137.77 on 2026-12-17)
-- 4-week change: -4.9% (from $149.06 on 2026-11-25)
+- NVDA close: $134.85
+- 1-week change: -4.9% (from $141.83 on 2026-12-24)
+- 4-week change: -10.4% (from $150.57 on 2026-12-03)
 - 52-week range: $119.22 – $238.86 (251 trading days in data)
-- Since 2026-01-02 close (NVDA $188.11 → $141.83 on 2026-12-24):
-  - vs S&P 500: -32.9 pts (NVDA -24.6%, S&P 500 +8.3%)
-  - vs Nasdaq: -33.0 pts (NVDA -24.6%, Nasdaq +8.4%)
-- NVDA market cap: $3.40T (24,000M shares)
-- AMD close: $481.10; market cap $796.25B (1,655M shares)
-- NVDA market cap vs AMD: $3.40T vs $796.25B, 4.27x (327.5% premium)
+- Since 2026-01-02 close (NVDA $188.11 → $134.85 on 2026-12-31):
+  - vs S&P 500: -34.2 pts (NVDA -28.3%, S&P 500 +5.9%)
+  - vs Nasdaq: -33.7 pts (NVDA -28.3%, Nasdaq +5.4%)
+- NVDA market cap: $3.24T (24,000M shares)
+- AMD close: $466.37; market cap $771.87B (1,655M shares)
+- NVDA market cap vs AMD: $3.24T vs $771.87B, 4.19x (319.3% premium)
 
 ## Valuation band [market_data]
 
@@ -24,12 +24,12 @@ Band = the average analyst estimate × the multiple range. Analyst estimates are
 
 - current fiscal year: EPS avg $9.65‡ (range $9.31 – $10.10‡, 54 analysts; Yahoo Finance) × 30x – 60x P/E
   - Band: $289.59 – $579.19 (full estimate range: $279.30 – $606.00)
-  - Current P/E on the average estimate: 14.7x
-  - Price $141.83 sits at -51% of the band: below the band
+  - Current P/E on the average estimate: 14.0x
+  - Price $134.85 sits at -53% of the band: below the band
 - next fiscal year: EPS avg $16.64‡ (range $12.27 – $18.79‡, 57 analysts; Yahoo Finance) × 30x – 60x P/E
   - Band: $499.22 – $998.44 (full estimate range: $368.10 – $1,127.10)
-  - Current P/E on the average estimate: 8.5x
-  - Price $141.83 sits at -72% of the band: below the band
+  - Current P/E on the average estimate: 8.1x
+  - Price $134.85 sits at -73% of the band: below the band
 
 ## Sources
 

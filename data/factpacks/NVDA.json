@@ -1,6 +1,6 @@
 {
-  "week_ending": "2026-12-24",
-  "close": 141.8300018310547,
+  "week_ending": "2026-12-31",
+  "close": 134.85000610351562,
   "band_basis": "eps",
   "bands": {
     "0y": {
@@ -9,7 +9,7 @@
       "yahoo_avg": 9.65313,
       "low": 289.5939,
       "high": 579.1878,
-      "position": -51.0,
+      "position": -53.4,
       "zone": "below the band"
     },
     "+1y": {
@@ -18,14 +18,14 @@
       "yahoo_avg": 16.64063,
       "low": 499.2189000000001,
       "high": 998.4378000000002,
-      "position": -71.6,
+      "position": -73.0,
       "zone": "below the band"
     }
   },
   "shares_m": 24000.0,
   "benchmark": {
     "symbol": "^GSPC",
-    "close": 7430.93017578125
+    "close": 7265.60986328125
   },
   "gate": {
     "ticker": "NVDA",
